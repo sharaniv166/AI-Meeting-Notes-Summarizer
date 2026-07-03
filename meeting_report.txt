@@ -1,0 +1,11 @@
+===== MEETING SUMMARY =====
+
+Meeting notes: Rahul, Priya, Manager, and Manager will meet on Friday to discuss the login module and the frontend.
+
+===== ACTION ITEMS =====
+
+Priya will finish the database schema tomorrow. Rahul will complete the login module by Friday. Priya will finish the frontend before testing starts.
+
+===== KEY DECISIONS =====
+
+Important decisions made

@@ -1,0 +1,9 @@
+Rahul: We need to complete the login module by Friday.
+
+Priya: I will finish the database schema tomorrow.
+
+Manager: Testing should begin next Monday.
+
+Rahul: The frontend should be completed before testing starts.
+
+Priya: I will also prepare the API documentation this week.
